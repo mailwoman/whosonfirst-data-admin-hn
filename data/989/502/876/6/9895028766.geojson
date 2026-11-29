@@ -9,6 +9,19 @@
     "geom:bbox":"-87.97594,14.79687,-87.97594,14.79687",
     "geom:latitude":14.79687,
     "geom:longitude":-87.97594,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0321",
+    "gn:asciiname":"Las Conchas",
+    "gn:country_code":"HN",
+    "gn:dem":643,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12266970,
+    "gn:latitude":14.79687,
+    "gn:longitude":-87.97594,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Las Conchas",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421179809 (Taulabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12266970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12266970"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028766,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Las Conchas",
     "wof:parent_id":421179809,
     "wof:placetype":"locality",

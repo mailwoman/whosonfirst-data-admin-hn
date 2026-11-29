@@ -9,6 +9,18 @@
     "geom:bbox":"-88.38333,13.83333,-88.38333,13.83333",
     "geom:latitude":13.83333,
     "geom:longitude":-88.38333,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"El Rosario",
+    "gn:country_code":"HN",
+    "gn:dem":485,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3610386,
+    "gn:latitude":13.83333,
+    "gn:longitude":-88.38333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"El Rosario",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671899 (Intibuc\u00e1), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3610386: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3610386"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090354,
-    "wof:lastmodified":1795746190,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Rosario",
     "wof:parent_id":85671899,
     "wof:placetype":"locality",

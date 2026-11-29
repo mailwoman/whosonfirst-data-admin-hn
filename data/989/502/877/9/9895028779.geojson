@@ -9,6 +9,19 @@
     "geom:bbox":"-88.16229,15.53273,-88.16229,15.53273",
     "geom:latitude":15.53273,
     "geom:longitude":-88.16229,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"0501",
+    "gn:asciiname":"Santa Teresa de Banaderos",
+    "gn:country_code":"HN",
+    "gn:dem":816,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12535000,
+    "gn:latitude":15.53273,
+    "gn:longitude":-88.16229,
+    "gn:modification_date":"2023-06-09",
+    "gn:name":"Santa Teresa de Ba\u00f1aderos",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170709 (San Pedro Sula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535000"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028779,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Santa Teresa de Ba\u00f1aderos",
     "wof:parent_id":421170709,
     "wof:placetype":"locality",

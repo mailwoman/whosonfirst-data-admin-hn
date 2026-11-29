@@ -9,6 +9,18 @@
     "geom:bbox":"-85.03333,16,-85.03333,16",
     "geom:latitude":16.0,
     "geom:longitude":-85.03333,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Batalla",
+    "gn:country_code":"HN",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3614816,
+    "gn:latitude":16,
+    "gn:longitude":-85.03333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Batalla",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671857 (Col\u00f3n), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3614816: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3614816"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090355,
-    "wof:lastmodified":1795746190,
+    "wof:lastmodified":1795932570,
     "wof:name":"Batalla",
     "wof:parent_id":85671857,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-87.08189,14.12236,-87.08189,14.12236",
     "geom:latitude":14.12236,
     "geom:longitude":-87.08189,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0823",
+    "gn:asciiname":"Zarabanda",
+    "gn:country_code":"HN",
+    "gn:dem":1435,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536309,
+    "gn:latitude":14.12236,
+    "gn:longitude":-87.08189,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Zarabanda",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170947 (Santa Lucia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536309: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536309"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028851,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Zarabanda",
     "wof:parent_id":421170947,
     "wof:placetype":"locality",

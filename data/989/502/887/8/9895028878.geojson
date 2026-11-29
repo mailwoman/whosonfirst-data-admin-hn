@@ -9,6 +9,19 @@
     "geom:bbox":"-87.93047,15.04839,-87.93047,15.04839",
     "geom:latitude":15.04839,
     "geom:longitude":-87.93047,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"0510",
+    "gn:asciiname":"Yojoa",
+    "gn:country_code":"HN",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13449613,
+    "gn:latitude":15.04839,
+    "gn:longitude":-87.93047,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Yojoa",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170711 (Santa Cruz de Yojoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13449613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13449613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028878,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Yojoa",
     "wof:parent_id":421170711,
     "wof:placetype":"locality",

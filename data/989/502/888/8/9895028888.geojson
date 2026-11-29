@@ -9,6 +9,19 @@
     "geom:bbox":"-87.06446,14.08414,-87.06446,14.08414",
     "geom:latitude":14.08414,
     "geom:longitude":-87.06446,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"San Juan del Rancho",
+    "gn:country_code":"HN",
+    "gn:dem":1154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13452304,
+    "gn:latitude":14.08414,
+    "gn:longitude":-87.06446,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"San Juan del Rancho",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701727 (Tegucigalpa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13452304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13452304"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028888,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"San Juan del Rancho",
     "wof:parent_id":1108701727,
     "wof:placetype":"locality",

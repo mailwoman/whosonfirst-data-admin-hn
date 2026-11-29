@@ -9,6 +9,19 @@
     "geom:bbox":"-87.18333,14.75,-87.18333,14.75",
     "geom:latitude":14.75,
     "geom:longitude":-87.18333,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0805",
+    "gn:asciiname":"El Porvenir",
+    "gn:country_code":"HN",
+    "gn:dem":622,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3610685,
+    "gn:latitude":14.75,
+    "gn:longitude":-87.18333,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"El Porvenir",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701669 (El Porvenir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3610685: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3610685"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028762,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Porvenir",
     "wof:parent_id":1108701669,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-87.11627,14.09246,-87.11627,14.09246",
     "geom:latitude":14.09246,
     "geom:longitude":-87.11627,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"Canta Gallo",
+    "gn:country_code":"HN",
+    "gn:dem":1654,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536323,
+    "gn:latitude":14.09246,
+    "gn:longitude":-87.11627,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Canta Gallo",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701727 (Tegucigalpa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536323: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536323"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028865,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Canta Gallo",
     "wof:parent_id":1108701727,
     "wof:placetype":"locality",

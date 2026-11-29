@@ -9,6 +9,19 @@
     "geom:bbox":"-87.91825,15.02888,-87.91825,15.02888",
     "geom:latitude":15.02888,
     "geom:longitude":-87.91825,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"0510",
+    "gn:asciiname":"Achiotal",
+    "gn:country_code":"HN",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12266972,
+    "gn:latitude":15.02888,
+    "gn:longitude":-87.91825,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Achiotal",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170711 (Santa Cruz de Yojoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12266972: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12266972"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028768,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Achiotal",
     "wof:parent_id":421170711,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-87.04037,14.08651,-87.04037,14.08651",
     "geom:latitude":14.08651,
     "geom:longitude":-87.04037,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0817",
+    "gn:asciiname":"El Metal",
+    "gn:country_code":"HN",
+    "gn:dem":1254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536302,
+    "gn:latitude":14.08651,
+    "gn:longitude":-87.04037,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"El Metal",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421184149 (San Antonio de Oriente), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536302"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028844,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Metal",
     "wof:parent_id":421184149,
     "wof:placetype":"locality",

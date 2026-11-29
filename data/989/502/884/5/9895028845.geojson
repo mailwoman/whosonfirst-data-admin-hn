@@ -9,6 +9,19 @@
     "geom:bbox":"-87.04893,14.08808,-87.04893,14.08808",
     "geom:latitude":14.08808,
     "geom:longitude":-87.04893,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0817",
+    "gn:asciiname":"Las Casitas",
+    "gn:country_code":"HN",
+    "gn:dem":1291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536303,
+    "gn:latitude":14.08808,
+    "gn:longitude":-87.04893,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Las Casitas",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421184149 (San Antonio de Oriente), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536303"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028845,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Las Casitas",
     "wof:parent_id":421184149,
     "wof:placetype":"locality",

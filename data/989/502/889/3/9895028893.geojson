@@ -9,6 +9,19 @@
     "geom:bbox":"-84.7631,15.89249,-84.7631,15.89249",
     "geom:latitude":15.89249,
     "geom:longitude":-84.7631,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"0902",
+    "gn:asciiname":"Nueva Jerusalen",
+    "gn:country_code":"HN",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631574,
+    "gn:latitude":15.89249,
+    "gn:longitude":-84.7631,
+    "gn:modification_date":"2026-04-28",
+    "gn:name":"Nueva Jerusalen",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701651 (Belen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631574"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028893,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Nueva Jerusalen",
     "wof:parent_id":1108701651,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-86.76667,14,-86.76667,14",
     "geom:latitude":14.0,
     "geom:longitude":-86.76667,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"0710",
+    "gn:asciiname":"Potrerillos",
+    "gn:country_code":"HN",
+    "gn:dem":687,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3603352,
+    "gn:latitude":14,
+    "gn:longitude":-86.76667,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Potrerillos",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701691 (Potrerillos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3603352: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3603352"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028758,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Potrerillos",
     "wof:parent_id":1108701691,
     "wof:placetype":"locality",

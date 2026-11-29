@@ -9,6 +9,19 @@
     "geom:bbox":"-87.09175,14.14974,-87.09175,14.14974",
     "geom:latitude":14.14974,
     "geom:longitude":-87.09175,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0823",
+    "gn:asciiname":"La Granadilla",
+    "gn:country_code":"HN",
+    "gn:dem":1626,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536293,
+    "gn:latitude":14.14974,
+    "gn:longitude":-87.09175,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"La Granadilla",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170947 (Santa Lucia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536293: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536293"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028835,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"La Granadilla",
     "wof:parent_id":421170947,
     "wof:placetype":"locality",
