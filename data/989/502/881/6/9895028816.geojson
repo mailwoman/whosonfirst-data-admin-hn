@@ -9,6 +9,19 @@
     "geom:bbox":"-87.3511,14.16142,-87.3511,14.16142",
     "geom:latitude":14.16142,
     "geom:longitude":-87.3511,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"El Portillo de La Cruz",
+    "gn:country_code":"HN",
+    "gn:dem":1204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536263,
+    "gn:latitude":14.16142,
+    "gn:longitude":-87.3511,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"El Portillo de La Cruz",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701727 (Tegucigalpa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536263"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028816,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Portillo de La Cruz",
     "wof:parent_id":1108701727,
     "wof:placetype":"locality",

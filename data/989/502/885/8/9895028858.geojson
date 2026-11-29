@@ -9,6 +9,19 @@
     "geom:bbox":"-87.2558,14.18187,-87.2558,14.18187",
     "geom:latitude":14.18187,
     "geom:longitude":-87.2558,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"El Naranjo",
+    "gn:country_code":"HN",
+    "gn:dem":1210,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536316,
+    "gn:latitude":14.18187,
+    "gn:longitude":-87.2558,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"El Naranjo",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701727 (Tegucigalpa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536316: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536316"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028858,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Naranjo",
     "wof:parent_id":1108701727,
     "wof:placetype":"locality",

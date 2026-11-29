@@ -9,6 +9,19 @@
     "geom:bbox":"-87.09745,14.00441,-87.09745,14.00441",
     "geom:latitude":14.00441,
     "geom:longitude":-87.09745,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0825",
+    "gn:asciiname":"El Infiernero",
+    "gn:country_code":"HN",
+    "gn:dem":1354,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536217,
+    "gn:latitude":14.00441,
+    "gn:longitude":-87.09745,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"El Infiernero",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421201047 (Tatumbla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536217"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028793,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Infiernero",
     "wof:parent_id":421201047,
     "wof:placetype":"locality",

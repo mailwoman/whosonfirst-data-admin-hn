@@ -9,6 +9,19 @@
     "geom:bbox":"-87.19953,14.2,-87.19953,14.2",
     "geom:latitude":14.2,
     "geom:longitude":-87.19953,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"Las Sabanas",
+    "gn:country_code":"HN",
+    "gn:dem":915,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536283,
+    "gn:latitude":14.2,
+    "gn:longitude":-87.19953,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Las Sabanas",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701727 (Tegucigalpa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536283: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536283"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028825,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Las Sabanas",
     "wof:parent_id":1108701727,
     "wof:placetype":"locality",

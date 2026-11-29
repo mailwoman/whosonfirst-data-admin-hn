@@ -9,6 +9,19 @@
     "geom:bbox":"-85.8227,16.50423,-85.8227,16.50423",
     "geom:latitude":16.50423,
     "geom:longitude":-85.8227,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1102",
+    "gn:asciiname":"Noland Bight",
+    "gn:country_code":"HN",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118668,
+    "gn:latitude":16.50423,
+    "gn:longitude":-85.8227,
+    "gn:modification_date":"2024-10-30",
+    "gn:name":"Noland Bight",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421188765 (Guanaja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118668: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118668"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895028877,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"Noland Bight",
     "wof:parent_id":421188765,
     "wof:placetype":"locality",

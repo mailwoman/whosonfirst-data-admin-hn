@@ -9,6 +9,18 @@
     "geom:bbox":"-88.23333,13.88333,-88.23333,13.88333",
     "geom:latitude":13.88333,
     "geom:longitude":-88.23333,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"San Antonio",
+    "gn:country_code":"HN",
+    "gn:dem":320,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3602514,
+    "gn:latitude":13.88333,
+    "gn:longitude":-88.23333,
+    "gn:modification_date":"1993-12-23",
+    "gn:name":"San Antonio",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671899 (Intibuc\u00e1), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3602514: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3602514"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090353,
-    "wof:lastmodified":1795746190,
+    "wof:lastmodified":1795932570,
     "wof:name":"San Antonio",
     "wof:parent_id":85671899,
     "wof:placetype":"locality",

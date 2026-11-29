@@ -9,6 +9,19 @@
     "geom:bbox":"-87.09657,14.12047,-87.09657,14.12047",
     "geom:latitude":14.12047,
     "geom:longitude":-87.09657,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"0823",
+    "gn:asciiname":"El Desvio",
+    "gn:country_code":"HN",
+    "gn:dem":1425,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536306,
+    "gn:latitude":14.12047,
+    "gn:longitude":-87.09657,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"El Desv\u00edo",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421170947 (Santa Lucia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536306"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028848,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"El Desv\u00edo",
     "wof:parent_id":421170947,
     "wof:placetype":"locality",

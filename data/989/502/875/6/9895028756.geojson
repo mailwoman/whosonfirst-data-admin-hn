@@ -9,6 +9,19 @@
     "geom:bbox":"-86.88333,13.71667,-86.88333,13.71667",
     "geom:latitude":13.71667,
     "geom:longitude":-86.88333,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"0711",
+    "gn:asciiname":"San Antonio de Flores",
+    "gn:country_code":"HN",
+    "gn:dem":754,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3602439,
+    "gn:latitude":13.71667,
+    "gn:longitude":-86.88333,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"San Antonio de Flores",
+    "gn:timezone":"America/Tegucigalpa",
     "iso:country":"HN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108701699 (San Antonio de Flores), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3602439: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3602439"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028756,
-    "wof:lastmodified":1795735083,
+    "wof:lastmodified":1795932570,
     "wof:name":"San Antonio de Flores",
     "wof:parent_id":1108701699,
     "wof:placetype":"locality",
